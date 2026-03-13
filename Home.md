@@ -125,7 +125,7 @@ Some teams use plain data transfer objects with a separate command/query handler
 
 ## 2. Architecture Overview
 
-ActiveForge is a **lightweight Active Record ORM** for .NET 8. It is split across provider assemblies to keep database-specific concerns separate from the core abstractions.
+ActiveForge is a **lightweight Active Record ORM** for .NET. It is split across provider assemblies to keep database-specific concerns separate from the core abstractions.
 
 ### 2.1 Assembly Split
 
